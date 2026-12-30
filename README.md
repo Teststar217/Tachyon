@@ -1,4 +1,4 @@
-# AEON
+# Tachyon
 
 <img width="315" height="255" alt="image" src="https://github.com/user-attachments/assets/ef992302-3227-46fe-9a95-1310fe2c917e" />
 
