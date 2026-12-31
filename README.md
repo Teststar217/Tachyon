@@ -2,6 +2,8 @@
 
 <img width="315" height="255" alt="image" src="https://github.com/user-attachments/assets/ef992302-3227-46fe-9a95-1310fe2c917e" />
 
+https://github.com/user-attachments/assets/67a3697e-9e4e-48a0-a8d1-ef7b9601b033
+
 A Windows 11, Android
 
 ## Features
